@@ -4,7 +4,7 @@ go 1.25.5
 
 require (
 	github.com/alecthomas/kong v1.17.0
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/stretchr/testify v1.12.1
 )
 
